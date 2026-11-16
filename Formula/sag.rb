@@ -1,9 +1,9 @@
 class Sag < Formula
   desc "Smart AI Gateway"
   homepage "https://github.com/rainbowatcher/sag"
-  url "https://github.com/rainbowatcher/sag/releases/download/v0.11.1/sag-v0.11.1-aarch64-apple-darwin.tar.gz"
-  sha256 "15734ebcc96d4291791e6301f128b7a9b9317ba7e5ed40d7b2ace71c6030feb2"
-  version "0.11.1"
+  url "https://github.com/rainbowatcher/sag/releases/download/v0.11.2/sag-v0.11.2-aarch64-apple-darwin.tar.gz"
+  sha256 "3fcd1e6018953349977905a8ed6674f1bb27c8e95121f365f569652ab6ba1c08"
+  version "0.11.2"
 
   livecheck do
     url :stable
